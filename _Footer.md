@@ -5,3 +5,6 @@ The Mass Drug Administration programs (MDA) have been acknowledged for the reduc
 So far, there is no effective cure for onchocerciasis. However, identification of targets is crucial in drug development, read [here](https://pubmed.ncbi.nlm.nih.gov/33466870/). There is therefore an urgent need to search for effective, affordable and less restrictive drugs for MDA approaches to eliminate onchocerciasis.
 
 We were motivated into this project when we found out that some of our Schiff bases derived from isoniazid and their metal complexes showed promising activities against onchocerciasis, [here](https://www.researchgate.net/publication/285369289_Synthesis_and_Anti-Onchocercal_Activity_of_Isonicotinoylhydrazones_and_their_Copper_II_and_ZincII_Complexes).
+
+Our renewed efforts are to continue the subtle modification of isoniazid by simple condensation with suitable aldehydes to obtain Schiff bases with improved solubility. solubility is critical in designing drug-like molecules. 
+We seek to use our molecules in to further our study to target identification. The drug target for onchocerciasis has not been clearly identified. 
