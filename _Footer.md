@@ -1,1 +1,3 @@
 
+N'-((5-(trifluoromethyl)pyrazin-2-yl)methylene)isonicotinohydrazide **(EMN1-1)** was synthesised from isoniazid and 2-(trifluoromethyl)pyrimidine-5-carboxaldehyde in equimolar proportions, by a method of Mainsah et al., | Bentham Science (eurekaselect.com)](https://www.eurekaselect.com/article/72062). 
+https://uk-mynotebook.labarchives.com/attachments/inline_image/MzAyNzEuOHwyMzI4Ni8yMzI4Ni9Ob3RlYm9vay84MDgyMDQ4OTF8NzY4NDMuOA==?ep_id=MTEuNzAwMDAwMDAwMDAwMDAxfDIzMjg2LzkvRW50cnlQYXJ0LzE2MjQxNTU1ODF8MjkuNw==&file_name=1699966395445.png
