@@ -4,5 +4,5 @@ The Mass Drug Administration programs (MDA) have been acknowledged for the reduc
 
 So far, there is no effective cure for onchocerciasis. However, identification of targets is crucial in drug development, read [here](https://pubmed.ncbi.nlm.nih.gov/33466870/). There is therefore an urgent need to search for effective, affordable and less restrictive drugs for MDA approaches to eliminate onchocerciasis.
 
-This project concerns one series of small molecules that show some promise against the pathogen.
+This project concerns one series of small molecules that show some promise against the pathogen. We also hope to identify the molecular target of any active compound.
 
