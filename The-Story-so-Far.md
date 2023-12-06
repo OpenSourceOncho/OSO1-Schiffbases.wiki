@@ -2,7 +2,7 @@ It was found that some Schiff bases derived from isoniazid and their metal compl
 
 The current effort in this project is to modify these complexes to improve their solubility, which is critical in designing drug-like molecules. 
 
-# Comparative examination of some Chemical properties of previous and current Schiff bases
+1. Comparative examination of some Chemical properties of previous and current Schiff bases
 
 [Previous Ligand information.xlsx](https://github.com/OpenSourceOncho/OSO1-Schiffbases/files/13560939/Previous.Ligand.information.xlsx)
 
