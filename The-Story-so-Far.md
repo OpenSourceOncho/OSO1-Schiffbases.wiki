@@ -6,7 +6,9 @@ The current effort in this project is to modify these complexes to improve their
 Structures of previously synthesised ligands: 
 
 <a href="https://ibb.co/yFc6G54"><img src="https://i.ibb.co/1GtrhKz/Previous-Schiff-bases.png" alt="Previous-Schiff-bases" border="0"></a>
-a
+
+
+Additional ligand information 
 [Previous Ligand information.xlsx](https://github.com/OpenSourceOncho/OSO1-Schiffbases/files/13560939/Previous.Ligand.information.xlsx)
 
 [New Schiff bases Info.xlsx](https://github.com/OpenSourceOncho/OSO1-Schiffbases/files/13560953/New.Schiff.bases.Info.xlsx)
