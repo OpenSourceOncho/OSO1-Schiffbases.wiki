@@ -49,4 +49,4 @@ All the seven targeted novel ligands have been synthesised and their structures 
 
 
 
-Cobalt (II), Nickel (II), Copper (II) and zinc (II) complexes of these ligands have been synthesised. 
+Cobalt (II), Nickel (II), Copper (II) and zinc (II) complexes of these ligands have been synthesised in the ratio 2:1 for ligand to metal respectively.  
