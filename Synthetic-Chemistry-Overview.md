@@ -25,7 +25,23 @@ m/z (m+1) = 296
 
 
 
+Ligand 2
+
+![EMN2-1](https://github.com/OpenSourceOncho/OSO1-Schiffbases/assets/147165418/aaba3d43-50e6-4054-887b-9fa6222bb460)
 
 
-The seven targeted novel ligands have been synthesised and their structures and Log P values presented below:
+LC-MS info
+![image](https://github.com/OpenSourceOncho/OSO1-Schiffbases/assets/147165418/fa9bdb91-680e-4b18-8c89-1fcc05d48a76)
+
+
+![image](https://github.com/OpenSourceOncho/OSO1-Schiffbases/assets/147165418/5c404fa4-bad8-4991-87cf-36015607245a)
+
+
+m/z  (m+1) = 243
+
+
+
+
+
+All the seven targeted novel ligands have been synthesised and their structures and Log P values presented below:
 ![New ligands](https://github.com/OpenSourceOncho/OSO1-Schiffbases/assets/147165418/41c13142-1d82-47a8-a1b3-a53cbf15cbc3)
