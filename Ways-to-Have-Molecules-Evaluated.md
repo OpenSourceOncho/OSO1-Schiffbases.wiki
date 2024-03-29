@@ -1,0 +1,1 @@
+Our molecules will be evaluated against _Brugia malayi_ mfs in LSTM and against _Onchocerca ochengi_ mf and adults worms in the laboratory for drugs and molecular diagnostics research, University of Buea. 
