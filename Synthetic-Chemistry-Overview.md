@@ -45,3 +45,8 @@ m/z  (m+1) = 243
 
 All the seven targeted novel ligands have been synthesised and their structures and Log P values presented below:
 ![New ligands](https://github.com/OpenSourceOncho/OSO1-Schiffbases/assets/147165418/41c13142-1d82-47a8-a1b3-a53cbf15cbc3)
+
+
+
+
+Cobalt (II), Nickel (II), Copper (II) and zinc (II) complexes of these ligands have been synthesised. 
