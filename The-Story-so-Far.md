@@ -1,4 +1,4 @@
-It was found that some Schiff bases derived from isoniazid and their metal complexes showed promising activities against onchocerciasis, [here](https://www.researchgate.net/publication/285369289_Synthesis_and_Anti-Onchocercal_Activity_of_Isonicotinoylhydrazones_and_their_Copper_II_and_ZincII_Complexes).
+It was found through a cross screening program at the University of Buea, that some Schiff bases derived from isoniazid and their metal complexes showed promising activities against onchocerciasis, [here](https://www.researchgate.net/publication/285369289_Synthesis_and_Anti-Onchocercal_Activity_of_Isonicotinoylhydrazones_and_their_Copper_II_and_ZincII_Complexes).
 
 The current effort in this project is to modify these complexes to improve their solubility, which is critical in designing drug-like molecules. 
 
