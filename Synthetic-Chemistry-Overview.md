@@ -46,6 +46,12 @@ m/z  (m+1) = 243
 All the seven targeted novel ligands have been synthesised and their structures and Log P values presented below:
 ![New ligands](https://github.com/OpenSourceOncho/OSO1-Schiffbases/assets/147165418/41c13142-1d82-47a8-a1b3-a53cbf15cbc3)
 
+Single crystal x-ray structures of two ligands were obtained.
+
+![1-6-image2](https://github.com/OpenSourceOncho/OSO1-Schiffbases/assets/147165418/387986c2-7e01-4284-976f-0bc3db8ace03)
+
+
+![1-6-image2](https://github.com/OpenSourceOncho/OSO1-Schiffbases/assets/147165418/39cf4235-5f59-4651-9245-b08a5c347df1)
 
 
 
