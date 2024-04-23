@@ -48,7 +48,8 @@ All the seven targeted novel ligands have been synthesised and their structures 
 
 Single crystal x-ray structures of two ligands were obtained.
 
-![1-6-image2](https://github.com/OpenSourceOncho/OSO1-Schiffbases/assets/147165418/387986c2-7e01-4284-976f-0bc3db8ace03)
+![1-1-image1](https://github.com/OpenSourceOncho/OSO1-Schiffbases/assets/147165418/7171cd4d-4f7c-4720-a41f-6e8c03132a31)
+
 
 
 ![1-6-image2](https://github.com/OpenSourceOncho/OSO1-Schiffbases/assets/147165418/39cf4235-5f59-4651-9245-b08a5c347df1)
